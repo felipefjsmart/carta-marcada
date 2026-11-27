@@ -1,0 +1,24 @@
+{
+  "name": "Carta Marcada · Leitor de PDF",
+  "short_name": "Carta Marcada",
+  "description": "Leitor de PDF offline com voz, OCR e modo sono.",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#090204",
+  "theme_color": "#090204",
+  "lang": "pt-BR",
+  "icons": [
+    { "src": "icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any" },
+    { "src": "icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "maskable" }
+  ],
+  "shortcuts": [
+    {
+      "name": "Abrir um PDF",
+      "short_name": "Abrir",
+      "url": "./index.html?acao=abrir",
+      "icons": [{ "src": "icon.svg", "sizes": "any", "type": "image/svg+xml" }]
+    }
+  ]
+}
